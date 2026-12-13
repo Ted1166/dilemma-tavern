@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 995" width="900" height="995" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#44566a"/></marker></defs>
+<rect width="900" height="995" fill="#ffffff"/>
+<text x="450" y="34" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f2a36">One epoch in Dilemma Tavern</text>
+<rect x="140" y="70" width="440" height="76" rx="12" fill="#eef3f8" stroke="#3a4a5a" stroke-width="2"/>
+<text x="360.0" y="102.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2a36">Anyone calls Advance</text>
+<text x="360.0" y="124.0" text-anchor="middle" font-size="14" fill="#33414f">allowed once 10 blocks have passed</text>
+<rect x="140" y="190" width="440" height="76" rx="12" fill="#eef3f8" stroke="#3a4a5a" stroke-width="2"/>
+<text x="360.0" y="222.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2a36">Replay every match</text>
+<text x="360.0" y="244.0" text-anchor="middle" font-size="14" fill="#33414f">exact scores by cycle detection, nothing cached</text>
+<rect x="140" y="310" width="440" height="76" rx="12" fill="#eef3f8" stroke="#3a4a5a" stroke-width="2"/>
+<text x="360.0" y="342.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2a36">Shift population shares</text>
+<text x="360.0" y="364.0" text-anchor="middle" font-size="14" fill="#33414f">toward the best scorers (replicator step)</text>
+<rect x="140" y="430" width="440" height="76" rx="12" fill="#eef3f8" stroke="#3a4a5a" stroke-width="2"/>
+<text x="360.0" y="462.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2a36">Drop the extinct</text>
+<text x="360.0" y="484.0" text-anchor="middle" font-size="14" fill="#33414f">any strategy under 1% is removed</text>
+<polygon points="360,550 530,610.0 360,670 190,610.0" fill="#fdf3dc" stroke="#8a6a1f" stroke-width="2"/>
+<text x="360" y="608.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2a36">End of season?</text>
+<text x="360" y="630.0" text-anchor="middle" font-size="14" fill="#33414f">every 12th epoch</text>
+<rect x="140" y="724" width="440" height="100" rx="12" fill="#e6f4ea" stroke="#2f6b43" stroke-width="2"/>
+<text x="360.0" y="757.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2a36">Crown the leader in the hall of fame</text>
+<text x="360.0" y="779.0" text-anchor="middle" font-size="14" fill="#33414f">rotate the payoff rules</text>
+<text x="360.0" y="801.0" text-anchor="middle" font-size="14" fill="#33414f">a stranger walks in with 5%</text>
+<line x1="360" y1="146" x2="360" y2="188" stroke="#44566a" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="360" y1="266" x2="360" y2="308" stroke="#44566a" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="360" y1="386" x2="360" y2="428" stroke="#44566a" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="360" y1="506" x2="360" y2="548" stroke="#44566a" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="360" y1="670" x2="360" y2="722" stroke="#44566a" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="374" y="700" font-size="15" font-weight="bold" fill="#2f6b43">yes</text>
+<polyline points="530,610.0 670.0,610.0 670.0,108 583,108" fill="none" stroke="#44566a" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="542" y="600.0" font-size="15" font-weight="bold" fill="#8a6a1f">no</text>
+<polyline points="580,774 740.0,774 740.0,108 670.0,108" fill="none" stroke="#44566a" stroke-width="2.5"/>
+<text x="682.0" y="359.0" font-size="14" fill="#33414f" transform="rotate(90 682.0 359.0)" text-anchor="middle">wait for the next Advance</text>
+<rect x="90" y="874" width="540" height="92" rx="12" fill="#f7f7f7" stroke="#6b7785" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="360.0" y="903.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2a36">Players can enter at any time with Fork or Register</text>
+<text x="360.0" y="925.0" text-anchor="middle" font-size="14" fill="#33414f">a newcomer takes 5% of the dish from everyone,</text>
+<text x="360.0" y="947.0" text-anchor="middle" font-size="14" fill="#33414f">and the weakest strategy is evicted when 12 are alive</text>
+</svg>
